@@ -1,0 +1,14 @@
+#ifndef INCLUDE_CONFIG_H
+#define INCLUDE_CONFIG_H
+
+#define LOAD_BASE 0x400000
+#define CODE_OFFSET 0x1000
+#define CODE_ALIGN 0x1000
+#define MAX_CODE_SIZE 0x10000
+#define MEMORY_SIZE 0x10000
+
+/* Not for editing */
+
+#define IMAGE_SIZE (CODE_OFFSET + MAX_CODE_SIZE)
+
+#endif
